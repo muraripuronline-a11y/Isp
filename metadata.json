@@ -1,0 +1,5 @@
+{
+  "name": "Super Admin Panel",
+  "description": "A powerful Super Admin dashboard for managing operators, routers, customers, billing, and more.",
+  "requestFramePermissions": []
+}
